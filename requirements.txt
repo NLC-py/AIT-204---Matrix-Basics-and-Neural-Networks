@@ -1,0 +1,5 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn # May need to be installed externally/ outside of venv
